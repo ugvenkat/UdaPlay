@@ -1,0 +1,66 @@
+[
+  {
+    "id": "1",
+    "name": "Electronic Arts (EA)",
+    "founded": "May 28, 1982",
+    "headquarters": "Redwood City, California, USA",
+    "notable_franchises": ["FIFA", "Madden NFL", "The Sims", "Battlefield", "Need for Speed", "Mass Effect"],
+    "description": "Electronic Arts is an American video game company known for sports simulations and major franchises. EA has studios worldwide including EA Vancouver, DICE, BioWare, and Respawn Entertainment."
+  },
+  {
+    "id": "2",
+    "name": "Rockstar Games",
+    "founded": "December 1998",
+    "headquarters": "New York City, New York, USA",
+    "notable_franchises": ["Grand Theft Auto", "Red Dead Redemption", "Bully", "Max Payne"],
+    "description": "Rockstar Games is an American video game publisher known for open-world games. They are currently developing Grand Theft Auto VI, expected to be one of the most anticipated game releases in history."
+  },
+  {
+    "id": "3",
+    "name": "Nintendo",
+    "founded": "September 23, 1889",
+    "headquarters": "Kyoto, Japan",
+    "notable_franchises": ["Mario", "Zelda", "Pokemon", "Metroid", "Donkey Kong", "Kirby"],
+    "description": "Nintendo is a Japanese multinational video game company and one of the most valuable companies in the gaming industry. Known for innovative hardware like the Switch and timeless first-party franchises."
+  },
+  {
+    "id": "4",
+    "name": "Sony Interactive Entertainment",
+    "founded": "November 3, 1993",
+    "headquarters": "San Mateo, California, USA",
+    "notable_franchises": ["God of War", "Spider-Man", "Horizon", "The Last of Us", "Gran Turismo"],
+    "description": "Sony Interactive Entertainment develops and markets the PlayStation brand of consoles and games. First-party studios include Santa Monica Studio, Naughty Dog, Guerrilla Games, and Insomniac Games."
+  },
+  {
+    "id": "5",
+    "name": "Microsoft / Xbox Game Studios",
+    "founded": "2002",
+    "headquarters": "Redmond, Washington, USA",
+    "notable_franchises": ["Halo", "Forza", "Gears of War", "Minecraft", "Flight Simulator"],
+    "description": "Xbox Game Studios is the video game publishing division of Microsoft. After acquiring Activision Blizzard in 2023, it became one of the largest gaming companies in the world."
+  },
+  {
+    "id": "6",
+    "name": "FromSoftware",
+    "founded": "November 1, 1986",
+    "headquarters": "Tokyo, Japan",
+    "notable_franchises": ["Dark Souls", "Elden Ring", "Sekiro", "Bloodborne", "Armored Core"],
+    "description": "FromSoftware is a Japanese game developer known for challenging action RPGs called 'Soulsborne' games. Their collaboration with George R.R. Martin on Elden Ring was a major commercial and critical success."
+  },
+  {
+    "id": "7",
+    "name": "CD Projekt Red",
+    "founded": "1994",
+    "headquarters": "Warsaw, Poland",
+    "notable_franchises": ["The Witcher", "Cyberpunk 2077"],
+    "description": "CD Projekt Red is a Polish video game developer known for The Witcher series and Cyberpunk 2077. They are currently developing The Witcher 4 and a sequel to Cyberpunk 2077."
+  },
+  {
+    "id": "8",
+    "name": "Epic Games",
+    "founded": "1991",
+    "headquarters": "Cary, North Carolina, USA",
+    "notable_franchises": ["Fortnite", "Gears of War", "Unreal Tournament"],
+    "description": "Epic Games is an American video game company best known for Fortnite and the Unreal Engine. They also own the Epic Games Store, a digital distribution platform competing with Steam."
+  }
+]

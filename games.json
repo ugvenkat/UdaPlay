@@ -1,0 +1,122 @@
+[
+  {
+    "id": "1",
+    "title": "FIFA 21",
+    "developer": "EA Vancouver",
+    "publisher": "Electronic Arts",
+    "release_date": "October 9, 2020",
+    "platforms": ["PlayStation 4", "PlayStation 5", "Xbox One", "Xbox Series X/S", "PC", "Nintendo Switch"],
+    "genre": ["Sports", "Football/Soccer Simulation"],
+    "description": "FIFA 21 is a football simulation video game published by Electronic Arts. It features over 700 teams and 30 leagues. The game introduced new gameplay mechanics including agile dribbling and a new dynamic attacking system."
+  },
+  {
+    "id": "2",
+    "title": "God of War Ragnarok",
+    "developer": "Santa Monica Studio",
+    "publisher": "Sony Interactive Entertainment",
+    "release_date": "November 9, 2022",
+    "platforms": ["PlayStation 4", "PlayStation 5"],
+    "genre": ["Action-Adventure", "Hack and Slash"],
+    "description": "God of War Ragnarok is an action-adventure game and the ninth installment in the God of War series. Kratos and his son Atreus must prepare for the prophesied battle of Ragnarok across the Nine Realms of Norse mythology."
+  },
+  {
+    "id": "3",
+    "title": "Pokemon Red",
+    "developer": "Game Freak",
+    "publisher": "Nintendo",
+    "release_date": "February 27, 1996",
+    "platforms": ["Game Boy"],
+    "genre": ["Role-Playing Game (RPG)", "Monster Catching"],
+    "description": "Pokemon Red is a role-playing video game developed by Game Freak and published by Nintendo for the Game Boy. Players take on the role of a Pokemon Trainer to catch, train, and battle creatures called Pokemon, aiming to complete the Pokedex and defeat the Elite Four."
+  },
+  {
+    "id": "4",
+    "title": "Grand Theft Auto V",
+    "developer": "Rockstar North",
+    "publisher": "Rockstar Games",
+    "release_date": "September 17, 2013",
+    "platforms": ["PlayStation 3", "PlayStation 4", "PlayStation 5", "Xbox 360", "Xbox One", "Xbox Series X/S", "PC"],
+    "genre": ["Action-Adventure", "Open World"],
+    "description": "Grand Theft Auto V is an action-adventure game set in the fictional state of San Andreas. Players switch between three protagonists - Michael, Trevor, and Franklin - while completing missions and exploring the open world."
+  },
+  {
+    "id": "5",
+    "title": "The Legend of Zelda: Breath of the Wild",
+    "developer": "Nintendo EPD",
+    "publisher": "Nintendo",
+    "release_date": "March 3, 2017",
+    "platforms": ["Nintendo Switch", "Wii U"],
+    "genre": ["Action-Adventure", "Open World"],
+    "description": "Breath of the Wild is an open-world action-adventure game featuring Link exploring the kingdom of Hyrule to defeat Calamity Ganon. The game features a physics engine, chemistry engine, and an open-ended approach to puzzle solving."
+  },
+  {
+    "id": "6",
+    "title": "Elden Ring",
+    "developer": "FromSoftware",
+    "publisher": "Bandai Namco Entertainment",
+    "release_date": "February 25, 2022",
+    "platforms": ["PlayStation 4", "PlayStation 5", "Xbox One", "Xbox Series X/S", "PC"],
+    "genre": ["Action RPG", "Open World"],
+    "description": "Elden Ring is an action role-playing game set in the Lands Between. Developed by FromSoftware and featuring world-building by George R. R. Martin, players explore a vast open world while battling challenging enemies and bosses."
+  },
+  {
+    "id": "7",
+    "title": "Red Dead Redemption 2",
+    "developer": "Rockstar Studios",
+    "publisher": "Rockstar Games",
+    "release_date": "October 26, 2018",
+    "platforms": ["PlayStation 4", "Xbox One", "PC"],
+    "genre": ["Action-Adventure", "Open World", "Western"],
+    "description": "Red Dead Redemption 2 is a western-themed open-world action-adventure game. Set in 1899, players follow outlaw Arthur Morgan and the Van der Linde gang as they navigate a changing America."
+  },
+  {
+    "id": "8",
+    "title": "Minecraft",
+    "developer": "Mojang Studios",
+    "publisher": "Mojang Studios / Xbox Game Studios",
+    "release_date": "November 18, 2011",
+    "platforms": ["PC", "PlayStation", "Xbox", "Nintendo Switch", "Mobile", "Raspberry Pi"],
+    "genre": ["Sandbox", "Survival", "Creative"],
+    "description": "Minecraft is a sandbox video game where players explore procedurally generated 3D worlds and craft tools, build structures, and engage in combat. It is one of the best-selling video games of all time."
+  },
+  {
+    "id": "9",
+    "title": "Cyberpunk 2077",
+    "developer": "CD Projekt Red",
+    "publisher": "CD Projekt",
+    "release_date": "December 10, 2020",
+    "platforms": ["PlayStation 4", "PlayStation 5", "Xbox One", "Xbox Series X/S", "PC", "Google Stadia"],
+    "genre": ["Action RPG", "Open World", "Cyberpunk"],
+    "description": "Cyberpunk 2077 is an open-world action RPG set in Night City, a megalopolis in the future. Players take on the role of V, a mercenary outlaw going after a one-of-a-kind implant that is the key to immortality."
+  },
+  {
+    "id": "10",
+    "title": "Halo Infinite",
+    "developer": "343 Industries",
+    "publisher": "Xbox Game Studios",
+    "release_date": "December 8, 2021",
+    "platforms": ["Xbox One", "Xbox Series X/S", "PC"],
+    "genre": ["First-Person Shooter", "Open World"],
+    "description": "Halo Infinite is a first-person shooter and the sixth mainline entry in the Halo franchise. Master Chief must stop the Banished on a mysterious Halo ring. The game features an open-world campaign and a free-to-play multiplayer mode."
+  },
+  {
+    "id": "11",
+    "title": "Spider-Man: Miles Morales",
+    "developer": "Insomniac Games",
+    "publisher": "Sony Interactive Entertainment",
+    "release_date": "November 12, 2020",
+    "platforms": ["PlayStation 4", "PlayStation 5", "PC"],
+    "genre": ["Action-Adventure", "Superhero"],
+    "description": "Spider-Man: Miles Morales follows teenager Miles Morales as he adjusts to his new home in Harlem while following in the footsteps of his mentor Peter Parker as a new Spider-Man."
+  },
+  {
+    "id": "12",
+    "title": "Fortnite",
+    "developer": "Epic Games",
+    "publisher": "Epic Games",
+    "release_date": "July 25, 2017",
+    "platforms": ["PC", "PlayStation", "Xbox", "Nintendo Switch", "Mobile"],
+    "genre": ["Battle Royale", "Survival", "Shooter"],
+    "description": "Fortnite is a battle royale game where 100 players fight to be the last person standing. It features building mechanics, frequent seasonal events, and extensive collaborations with pop culture franchises."
+  }
+]
